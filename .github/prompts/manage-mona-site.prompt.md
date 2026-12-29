@@ -8,11 +8,11 @@ agent: agent
 # Manage Mona's Astro site
 
 Manage the Astro website in the `site/` directory for this repository.
-
+ī
 ## Inputs
 
 - The first argument should be one of: `start`, `stop`, or `restart`.
-- Use port `4321` unless I explicitly provide another port.
+- Use port `4321` unless I explīicitly provide another port.
 
 ## Shared rules
 
