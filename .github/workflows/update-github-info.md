@@ -7,15 +7,16 @@ on:
 permissions:
   contents: read
 strict: true
-engine: copilot
-copilot-sdk: true
+engine:
+  id: copilot
+  copilot-sdk: true
 network:
   allowed:
     - github.blog
     - github.com
 tools:
   edit: true
-  web-fetch: true
+  web-fetch:
 safe-outputs:
   create-pull-request:
     title-prefix: "[github-info] "
