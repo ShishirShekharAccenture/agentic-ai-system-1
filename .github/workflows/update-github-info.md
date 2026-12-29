@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch:
@@ -35,11 +36,13 @@ Use web fetch to read:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
-Review the latest official GitHub Blog and GitHub Changelog information, then update
+Review the latest official GitHub Blog, GitHub Changelog, and Awesome Copilot workflows,
+then update
 `site/content/github-info.md` with a short, practical summary that helps developers
 learn GitHub faster. Mention the source of every update derived from the Blog or
-Changelog.
+Changelog or Awesome Copilot workflows.
 
 Use the configured pull-request safe output to open a pull request for Mona to
 review. Include a concise summary of the changes and source links in the pull-request
